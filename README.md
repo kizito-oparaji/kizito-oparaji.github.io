@@ -1,15 +1,15 @@
 # Kizito Oparaji 
 
-### Full-Stack Web Developer
+### Frontend Web Developer
 
-I build modern, responsive, and scalable web applications.
+I build modern and responsive websites.
 
 ### Tech Stack
 
 **Frontend:** HTML, CSS, JavaScript, React
 
-**Backend:** Node.js, Express.js, Python
+**Backend:** Node.js, Express.js
 
-**Database:** MongoDB, PostgreSQL
+**Database:** PostgreSQL
 
-**Tools:** Git, GitHub, Linux
+**Tools:** Git, GitHub
